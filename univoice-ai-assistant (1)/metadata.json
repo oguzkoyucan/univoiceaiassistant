@@ -1,0 +1,7 @@
+{
+  "name": "UniVoice AI Assistant",
+  "description": "A simulated IVR customer service automation platform for University Student Affairs, powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
